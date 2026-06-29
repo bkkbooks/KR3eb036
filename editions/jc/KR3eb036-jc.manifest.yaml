@@ -1,0 +1,2012 @@
+canonical_identifier: bkk:krp/KR3eb036/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eb036/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 脈義簡摩
+  identifiers:
+    krp: KR3eb036
+  tags:
+    kr-categories: KR3eb
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb036.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eb036_000-jc.yaml, hash: 'sha256:2141c6b01bcc96d1eda3f5e5d83e4023dd61b9782a69ec27277a74e3c4ff1898'}
+  - {seq: 1, filename: KR3eb036_001-jc.yaml, hash: 'sha256:195fb287a2faba7451b44832ba2916bfaac37d462435d22706ef9dd072f52f0b'}
+  - {seq: 2, filename: KR3eb036_002-jc.yaml, hash: 'sha256:52cd50e2aea719e820e17398dd9c22eea3088c16eb379558fa3ac9195ae93bd2'}
+  - {seq: 3, filename: KR3eb036_003-jc.yaml, hash: 'sha256:53fbe9f32a9243373dc92fb64eece138b57eda002a788135dd09ef2ef41d549e'}
+  - {seq: 4, filename: KR3eb036_004-jc.yaml, hash: 'sha256:1a18b6afe1c711b3e9806f2476e7f86ec91aeb46ba7dac0013a2c1e64f43c759'}
+  - {seq: 5, filename: KR3eb036_005-jc.yaml, hash: 'sha256:97cf4b33690c3e98e5fa16b7c9898f7520856afb066b70daa2ae0114d0a1ad92'}
+  - {seq: 0, filename: KR3eb036_000-jc.yaml, hash: 'sha256:04318446bf26c34a78876040ab93fb2db52042c408035b302440abd78db52a73'}
+  - {seq: 6, filename: KR3eb036_006-jc.yaml, hash: 'sha256:1fd799f319653782cde2fad31eeaea5f5c0b3812c1da0b3b551e9b0e641583c5'}
+  - {seq: 7, filename: KR3eb036_007-jc.yaml, hash: 'sha256:2209f10e1d6776922ce4a5a847a2755fe0cb30c0118e9f0f09cd249183a949f8'}
+  - {seq: 8, filename: KR3eb036_008-jc.yaml, hash: 'sha256:aafc05dde0c6b0bd54678c0cde2ad2f61a0be30c82d082f406d6769050536862'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eb036_000-jc.markers.yaml, hash: 'sha256:a7387ab55f2f0f26e15f11410a835ae68c2732644e48d36d6ef51d2b2dbd76ca'}
+  - {seq: 1, role: markers, filename: assets/KR3eb036_001-jc.markers.yaml, hash: 'sha256:d34cab6368518cdd6274d9d2ae84749bad36afa239e9f18913e6e7f919c70661'}
+  - {seq: 2, role: markers, filename: assets/KR3eb036_002-jc.markers.yaml, hash: 'sha256:6c8844d57982b73acd61d2a367c5c98b0b7f8b7bce8f75ddc8744bae99b5b7ad'}
+  - {seq: 3, role: markers, filename: assets/KR3eb036_003-jc.markers.yaml, hash: 'sha256:e89e21d570bc9e05aaba3c898690fd91bc930a433e8ada3388d67a89768e3f80'}
+  - {seq: 4, role: markers, filename: assets/KR3eb036_004-jc.markers.yaml, hash: 'sha256:9a4a843f305e28f09922f3fcbb7a3ea0f16f79d4d8ae0f8e194e6f13873302b9'}
+  - {seq: 5, role: markers, filename: assets/KR3eb036_005-jc.markers.yaml, hash: 'sha256:b6a1b5b783ace08c3dde9e5c6add3ed93ef235177598aff9749f2fffd5d881ac'}
+  - {seq: 0, role: markers, filename: assets/KR3eb036_000-jc.markers.yaml, hash: 'sha256:a7387ab55f2f0f26e15f11410a835ae68c2732644e48d36d6ef51d2b2dbd76ca'}
+  - {seq: 6, role: markers, filename: assets/KR3eb036_006-jc.markers.yaml, hash: 'sha256:10cc2f9ec56f98790858b07a3d4fb2aa44fc083acd6d3a55cfb473ca75274f48'}
+  - {seq: 7, role: markers, filename: assets/KR3eb036_007-jc.markers.yaml, hash: 'sha256:d2f88cb72d6395cda19beed9b3c4061beb81ea04ca8f42d774087bc0656a8d5e'}
+  - {seq: 8, role: markers, filename: assets/KR3eb036_008-jc.markers.yaml, hash: 'sha256:8876199a530ae048938b67c887b86455395bb2334648e3ed508da9813805c04d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 455
+  label: 許序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d3.h1s1
+    span:
+    - front
+    - 455
+    - 1026
+  label: 王序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 360
+  label: 自敘
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6740
+  label: 卷一部位類
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d2
+    span:
+    - body
+    - 5
+    - 582
+  label: 寸口
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d3
+    span:
+    - body
+    - 582
+    - 854
+  label: 寸關尺
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d4
+    span:
+    - body
+    - 854
+    - 1120
+  label: 三部九候
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d5
+    span:
+    - body
+    - 1120
+    - 2064
+  label: 三部分配臟腑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.d5d20
+    span:
+    - body
+    - 1550
+    - 1627
+  label: 內經分配臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.d5d21
+    span:
+    - body
+    - 1627
+    - 1663
+  label: 王叔和分配臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.d5d22
+    span:
+    - body
+    - 1663
+    - 1698
+  label: 李瀕湖分配臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.d5d23
+    span:
+    - body
+    - 1698
+    - 1735
+  label: 張景岳分配臟腑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5.d5d24
+    span:
+    - body
+    - 1735
+    - 2064
+  label: 寸關尺分診三焦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d6
+    span:
+    - body
+    - 2064
+    - 3978
+  label: 人迎氣口
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d7
+    span:
+    - body
+    - 3978
+    - 4520
+  label: 趺陽太谿
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d8
+    span:
+    - body
+    - 4520
+    - 5312
+  label: 輕重呼吸浮沉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb036_jc_001-d5d9
+    span:
+    - body
+    - 5312
+    - 6740
+  label: 前後上下內外左右
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6.h1s1
+    span:
+    - body
+    - 0
+    - 5825
+  label: 卷二診法類
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d2
+    span:
+    - body
+    - 5
+    - 206
+  label: 早宴
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d3
+    span:
+    - body
+    - 206
+    - 303
+  label: 平臂
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d4
+    span:
+    - body
+    - 303
+    - 1032
+  label: 布指
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d5
+    span:
+    - body
+    - 1032
+    - 1491
+  label: 平息
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d6
+    span:
+    - body
+    - 1491
+    - 1940
+  label: 舉按尋推附七候
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d7
+    span:
+    - body
+    - 1940
+    - 3111
+  label: 脈分陰陽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d8
+    span:
+    - body
+    - 3111
+    - 3597
+  label: 脈分臟腑
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d9
+    span:
+    - body
+    - 3597
+    - 4581
+  label: 須察真假
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb036_jc_002-d6d10
+    span:
+    - body
+    - 4581
+    - 5825
+  label: 兼察色證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7.h1s1
+    span:
+    - body
+    - 0
+    - 9483
+  label: 卷三形象類
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d2
+    span:
+    - body
+    - 5
+    - 1425
+  label: 五臟平脈變脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d3
+    span:
+    - body
+    - 1425
+    - 2398
+  label: 四時平脈變脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d4
+    span:
+    - body
+    - 2398
+    - 2896
+  label: 六氣脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d5
+    span:
+    - body
+    - 2896
+    - 3709
+  label: 胃氣脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d6
+    span:
+    - body
+    - 3709
+    - 4219
+  label: 脈貴有根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d7
+    span:
+    - body
+    - 4219
+    - 4446
+  label: 脈貴有神
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d8
+    span:
+    - body
+    - 4446
+    - 5234
+  label: 脈有稟賦不同
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d9
+    span:
+    - body
+    - 5234
+    - 6422
+  label: 脈有變幻無定
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d10
+    span:
+    - body
+    - 6422
+    - 7336
+  label: 痼疾宿疾脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d11
+    span:
+    - body
+    - 7336
+    - 7778
+  label: 伏疾脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d12
+    span:
+    - body
+    - 7778
+    - 8405
+  label: 新病久病脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d13
+    span:
+    - body
+    - 8405
+    - 9285
+  label: 內因外因脈不內外因脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb036_jc_003-d7d14
+    span:
+    - body
+    - 9285
+    - 9483
+  label: 相類脈附相反脈
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.h1s1
+    span:
+    - body
+    - 0
+    - 19347
+  label: 卷四主病類
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8d2
+    span:
+    - body
+    - 5
+    - 1078
+  label: 陳修園二十八脈綱目
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8d3
+    span:
+    - body
+    - 1078
+    - 19347
+  label: 郭元峰二十八脈集說
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d4
+    span:
+    - body
+    - 1206
+    - 2838
+  label: 數脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d5
+    span:
+    - body
+    - 2838
+    - 3659
+  label: 浮脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d6
+    span:
+    - body
+    - 3659
+    - 4606
+  label: 沉脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d7
+    span:
+    - body
+    - 4606
+    - 4954
+  label: 遲脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d8
+    span:
+    - body
+    - 4954
+    - 5522
+  label: 滑脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d9
+    span:
+    - body
+    - 5522
+    - 6124
+  label: 澀脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d10
+    span:
+    - body
+    - 6124
+    - 6876
+  label: 實脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d11
+    span:
+    - body
+    - 6876
+    - 7480
+  label: 虛脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d12
+    span:
+    - body
+    - 7480
+    - 8651
+  label: 弦脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d13
+    span:
+    - body
+    - 8651
+    - 9360
+  label: 緩脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d14
+    span:
+    - body
+    - 9360
+    - 10124
+  label: 洪脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d15
+    span:
+    - body
+    - 10124
+    - 10685
+  label: 細脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d16
+    span:
+    - body
+    - 10685
+    - 11208
+  label: 長脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d17
+    span:
+    - body
+    - 11208
+    - 11675
+  label: 短脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d18
+    span:
+    - body
+    - 11675
+    - 12495
+  label: 緊脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d19
+    span:
+    - body
+    - 12495
+    - 12740
+  label: 散脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d20
+    span:
+    - body
+    - 12740
+    - 13028
+  label: 弱脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d21
+    span:
+    - body
+    - 13028
+    - 13299
+  label: 濡脈即軟字
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d22
+    span:
+    - body
+    - 13299
+    - 13675
+  label: 芤脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d23
+    span:
+    - body
+    - 13675
+    - 14152
+  label: 微脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d24
+    span:
+    - body
+    - 14152
+    - 15369
+  label: 動脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d25
+    span:
+    - body
+    - 15369
+    - 16121
+  label: 伏脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d26
+    span:
+    - body
+    - 16121
+    - 16319
+  label: 牢脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d27
+    span:
+    - body
+    - 16319
+    - 16561
+  label: 革脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d28
+    span:
+    - body
+    - 16561
+    - 17398
+  label: 結脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d29
+    span:
+    - body
+    - 17398
+    - 17962
+  label: 促脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d30
+    span:
+    - body
+    - 17962
+    - 18603
+  label: 代脈
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eb036_jc_004-d8.d3d31
+    span:
+    - body
+    - 18603
+    - 19347
+  label: 疾脈
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eb036_jc_005-d9.h1s1
+    span:
+    - body
+    - 0
+    - 1898
+  label: 卷五主病類
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3eb036_jc_005-d9d2
+    span:
+    - body
+    - 5
+    - 1528
+  label: 大小清濁四脈
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eb036_jc_005-d9d3
+    span:
+    - body
+    - 1528
+    - 1773
+  label: 濡弱微細相類出脈如
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eb036_jc_005-d9d4
+    span:
+    - body
+    - 1773
+    - 1898
+  label: 牢實相類出脈如
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d10.h1s1
+    span:
+    - body
+    - 0
+    - 4141
+  label: 浮沉表裡辨說出景岳傷寒篇
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d10d4
+    span:
+    - body
+    - 231
+    - 387
+  label: 表裡虛實大義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d10d5
+    span:
+    - body
+    - 387
+    - 679
+  label: 脈病異同出診宗三昧
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d10d6
+    span:
+    - body
+    - 679
+    - 3199
+  label: 脈證順逆
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d10d7
+    span:
+    - body
+    - 3199
+    - 4141
+  label: 察脈施治有貧富貴賤
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d11.h1s1
+    span:
+    - body
+    - 4141
+    - 6833
+  label: 初診久按不同出診宗三昧
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d11d6
+    span:
+    - body
+    - 4571
+    - 4947
+  label: 王脈不再見
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d11d7
+    span:
+    - body
+    - 4947
+    - 5378
+  label: 真臟脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eb036_jc_000-d11d8
+    span:
+    - body
+    - 5378
+    - 6833
+  label: 死脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12.h1s1
+    span:
+    - body
+    - 0
+    - 21999
+  label: 卷六名論彙編
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d2
+    span:
+    - body
+    - 6
+    - 274
+  label: 講脈須宗法聖經
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d3
+    span:
+    - body
+    - 274
+    - 574
+  label: 講脈須推求本原
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d4
+    span:
+    - body
+    - 574
+    - 721
+  label: 脈氣
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d5
+    span:
+    - body
+    - 721
+    - 1250
+  label: 脈位
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d6
+    span:
+    - body
+    - 1250
+    - 1489
+  label: 關前關後分陰陽診法
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d7
+    span:
+    - body
+    - 1489
+    - 2605
+  label: 盧子由審脈部位至數形體浮沉往來十法
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d8
+    span:
+    - body
+    - 2605
+    - 3639
+  label: 戴同甫審脈分合偶比類五法
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d9
+    span:
+    - body
+    - 3639
+    - 4036
+  label: 脈神非從跡象上苦思不能悟入
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d10
+    span:
+    - body
+    - 4036
+    - 4652
+  label: 韻伯論讀脈五法
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d11
+    span:
+    - body
+    - 4652
+    - 5203
+  label: 從證從脈說
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d12
+    span:
+    - body
+    - 5203
+    - 5415
+  label: 陰證陽脈陽證陰脈辨
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d13
+    span:
+    - body
+    - 5415
+    - 5487
+  label: 童男童女脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d14
+    span:
+    - body
+    - 5487
+    - 5961
+  label: 李士材人迎氣口說
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d15
+    span:
+    - body
+    - 5961
+    - 6610
+  label: 李東垣內外傷辨脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d16
+    span:
+    - body
+    - 6610
+    - 7517
+  label: 陶節庵傷寒六經脈證附史載之說
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d17
+    span:
+    - body
+    - 7517
+    - 7701
+  label: 陶節庵傷寒脈伏說
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d18
+    span:
+    - body
+    - 7701
+    - 8102
+  label: 易思蘭雜病脈伏治驗
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d19
+    span:
+    - body
+    - 8102
+    - 8459
+  label: 呂元膺傷寒發癍脈伏治驗
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d20
+    span:
+    - body
+    - 8459
+    - 9254
+  label: 諸家各病脈伏治驗
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d21
+    span:
+    - body
+    - 9254
+    - 9519
+  label: 三因論五臟相乘脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d22
+    span:
+    - body
+    - 9519
+    - 9944
+  label: 新病舊病相雜脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d23
+    span:
+    - body
+    - 9944
+    - 10220
+  label: 早晚不同脈必難治
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d24
+    span:
+    - body
+    - 10220
+    - 10633
+  label: 內因外因脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d25
+    span:
+    - body
+    - 10633
+    - 11180
+  label: 血積脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d26
+    span:
+    - body
+    - 11180
+    - 12240
+  label: 氣鬱脈附治驗
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d27
+    span:
+    - body
+    - 12240
+    - 12440
+  label: 氣血痛脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d28
+    span:
+    - body
+    - 12440
+    - 12690
+  label: 結脈主證
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d29
+    span:
+    - body
+    - 12690
+    - 12762
+  label: 臨診先據見證
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d30
+    span:
+    - body
+    - 12762
+    - 13085
+  label: 臨診先問病因
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d31
+    span:
+    - body
+    - 13085
+    - 13823
+  label: 病脈有定位無定位
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d32
+    span:
+    - body
+    - 13823
+    - 14438
+  label: 病脈有定象無定象
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d33
+    span:
+    - body
+    - 14438
+    - 14631
+  label: 太素脈
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d34
+    span:
+    - body
+    - 14631
+    - 14980
+  label: 明熹脈明熹字義未詳所出
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d35
+    span:
+    - body
+    - 14980
+    - 15230
+  label: 因形氣以定診
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d36
+    span:
+    - body
+    - 15230
+    - 16802
+  label: 王漢皋論老人脈病證治
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d37
+    span:
+    - body
+    - 16802
+    - 18196
+  label: 諸家論老人脈病證治
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d38
+    span:
+    - body
+    - 18196
+    - 18325
+  label: 洋菸體性功用全出王漢皋醫存
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d39
+    span:
+    - body
+    - 18325
+    - 18529
+  label: 癮者病證
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d40
+    span:
+    - body
+    - 18529
+    - 18840
+  label: 癮者脈象
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d41
+    span:
+    - body
+    - 18840
+    - 19109
+  label: 癮者患病治法
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d42
+    span:
+    - body
+    - 19109
+    - 19421
+  label: 煙利煙脫
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d43
+    span:
+    - body
+    - 19421
+    - 20028
+  label: 戒菸
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d44
+    span:
+    - body
+    - 20028
+    - 21481
+  label: 齊德之外科精義論脈證名狀二十六種
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eb036_jc_006-d12d45
+    span:
+    - body
+    - 21481
+    - 21999
+  label: 齊德之外科精義論三部諸脈主證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13.h1s1
+    span:
+    - body
+    - 0
+    - 27510
+  label: 卷七婦科診略
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d2
+    span:
+    - body
+    - 6
+    - 538
+  label: 婦人常脈
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d3
+    span:
+    - body
+    - 538
+    - 3683
+  label: 經月不調雜病脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d4
+    span:
+    - body
+    - 3683
+    - 4328
+  label: 經水適來適斷熱入血室誤汗誤觸房室諸脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d5
+    span:
+    - body
+    - 4328
+    - 5281
+  label: 帶下崩漏脈證附吐血下血
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d6
+    span:
+    - body
+    - 5281
+    - 5985
+  label: 血結血厥血分水分脈證俱出脈經
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d7
+    span:
+    - body
+    - 5985
+    - 6672
+  label: 疝瘕積聚脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d8
+    span:
+    - body
+    - 6672
+    - 7580
+  label: 咽中如有炙腐脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d9
+    span:
+    - body
+    - 7580
+    - 8210
+  label: 臟躁脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d10
+    span:
+    - body
+    - 8210
+    - 8817
+  label: 腹痛陰寒轉胞脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d11
+    span:
+    - body
+    - 8817
+    - 9903
+  label: 陰吹陰癢陰痛陰瘡
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d12
+    span:
+    - body
+    - 9903
+    - 10450
+  label: 無子絕產脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d13
+    span:
+    - body
+    - 10450
+    - 11886
+  label: 半產死胎脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d14
+    span:
+    - body
+    - 11886
+    - 13394
+  label: 夢交鬼胎怪胎脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d15
+    span:
+    - body
+    - 13394
+    - 14351
+  label: 經閉血敗癥瘕勞損似胎非胎脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d16
+    span:
+    - body
+    - 14351
+    - 17858
+  label: 妊娠正胎脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d17
+    span:
+    - body
+    - 17858
+    - 18558
+  label: 妊娠分男女脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d18
+    span:
+    - body
+    - 18558
+    - 20388
+  label: 妊娠雜病脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d19
+    span:
+    - body
+    - 20388
+    - 20851
+  label: 妊娠七八月及將產脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d20
+    span:
+    - body
+    - 20851
+    - 22226
+  label: 易產難產子死腹中胞衣不下下血不止脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d21
+    span:
+    - body
+    - 22226
+    - 22424
+  label: 新產生死脈象
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d22
+    span:
+    - body
+    - 22424
+    - 24824
+  label: 產後雜病脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d23
+    span:
+    - body
+    - 24824
+    - 25229
+  label: 室女經閉勞瘵脈證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eb036_jc_007-d13d24
+    span:
+    - body
+    - 25229
+    - 27510
+  label: 乳癰肺痿肺癰腸癰胃癰脈證
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.h1s1
+    span:
+    - body
+    - 0
+    - 22177
+  label: 卷八兒科診略
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d4
+    span:
+    - body
+    - 30
+    - 237
+  label: 診額法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d5
+    span:
+    - body
+    - 237
+    - 1992
+  label: 診虎口法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d6
+    span:
+    - body
+    - 1992
+    - 2117
+  label: 診山根法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d7
+    span:
+    - body
+    - 2117
+    - 2231
+  label: 診魚絡色法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d8
+    span:
+    - body
+    - 2231
+    - 2529
+  label: 診絡色法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d9
+    span:
+    - body
+    - 2529
+    - 2798
+  label: 五臟苗竅部位論
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d10
+    span:
+    - body
+    - 2798
+    - 3151
+  label: 面目五色吉凶總論
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d11
+    span:
+    - body
+    - 3151
+    - 4523
+  label: 診面五色主病法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d12
+    span:
+    - body
+    - 4523
+    - 5360
+  label: 診目形色主病法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d13
+    span:
+    - body
+    - 5360
+    - 5496
+  label: 診鼻法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d14
+    span:
+    - body
+    - 5496
+    - 5635
+  label: 診耳法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d15
+    span:
+    - body
+    - 5635
+    - 5935
+  label: 診唇口法附人中
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d16
+    span:
+    - body
+    - 5935
+    - 6397
+  label: 診舌法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d17
+    span:
+    - body
+    - 6397
+    - 6626
+  label: 診指爪法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d18
+    span:
+    - body
+    - 6626
+    - 6711
+  label: 診齒法並出內經脈經
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d19
+    span:
+    - body
+    - 6711
+    - 6921
+  label: 診大肉捷法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d20
+    span:
+    - body
+    - 6921
+    - 7349
+  label: 診尺膚寒熱法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d21
+    span:
+    - body
+    - 7349
+    - 7580
+  label: 診腸胃寒熱法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d22
+    span:
+    - body
+    - 7580
+    - 7662
+  label: 診五臟骨蒸法小兒疳疾同此
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d23
+    span:
+    - body
+    - 7662
+    - 7836
+  label: 東垣內外傷辨證
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d24
+    span:
+    - body
+    - 7836
+    - 8522
+  label: 切脈法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d25
+    span:
+    - body
+    - 8522
+    - 8789
+  label: 諸脈應病
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d26
+    span:
+    - body
+    - 8789
+    - 9157
+  label: 諸病應脈
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d27
+    span:
+    - body
+    - 9157
+    - 9653
+  label: 聞聲法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d28
+    span:
+    - body
+    - 9653
+    - 9942
+  label: 相初生壽夭法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d29
+    span:
+    - body
+    - 9942
+    - 10033
+  label: 相病吉凶要訣
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d30
+    span:
+    - body
+    - 10033
+    - 10336
+  label: 相病吉凶雜法
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d31
+    span:
+    - body
+    - 10336
+    - 13542
+  label: 病因治法大略
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d32
+    span:
+    - body
+    - 13542
+    - 14213
+  label: 臟腑外應病證通義
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d33
+    span:
+    - body
+    - 14213
+    - 18798
+  label: 小兒五臟證治
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d33d42
+    span:
+    - body
+    - 17971
+    - 18032
+  label: 魯伯嗣嬰童百問
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d33d43
+    span:
+    - body
+    - 18032
+    - 18798
+  label: 樓英醫學綱目
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d34
+    span:
+    - body
+    - 18798
+    - 19779
+  label: 變蒸
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d35
+    span:
+    - body
+    - 19779
+    - 20699
+  label: 痘證辨略
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d35d2
+    span:
+    - body
+    - 19783
+    - 19835
+  label: 看耳筋
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d35d3
+    span:
+    - body
+    - 19835
+    - 19956
+  label: 看形色
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d35d4
+    span:
+    - body
+    - 19956
+    - 20224
+  label: 辨脈
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d35d5
+    span:
+    - body
+    - 20224
+    - 20699
+  label: 辨證
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d36
+    span:
+    - body
+    - 20699
+    - 22017
+  label: 麻疹辨略
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d36d2
+    span:
+    - body
+    - 20703
+    - 20879
+  label: 辨脈
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14.d36d3
+    span:
+    - body
+    - 20879
+    - 22017
+  label: 辨證
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eb036_jc_008-d14d37
+    span:
+    - body
+    - 22017
+    - 22177
+  label: 兒科雜病痘疹專書目錄
+  type: section
+  level: 2
+hash: sha256:4299a271cdaa74733cf660d1f8a74ea6286f537226efe0aa078da775a1cccb16
